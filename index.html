@@ -5,7 +5,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
-    <meta name="description" content="">
+    <meta name="description" content="Yonggang Qi, associate professor at BUPT. Research on generative modeling, world models, and multimodal reasoning; publications at CVPR, ICLR, ICML, NeurIPS, and IJCV.">
     <meta name="author" content="">
     <link rel="icon" href="./bootstrap/favicon.ico">
 
@@ -38,6 +38,11 @@
     <nav class="navbar navbar-inverse navbar-fixed-top" id="main-nav">
       <div class="container">
         <div class="navbar-header">
+          <button type="button" class="navbar-toggle collapsed" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation" onclick="toggleNavigation()">
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
           <a class="navbar-brand" href="index.html"></a>
         </div>
         <div id="navbar" class="collapse navbar-collapse">
@@ -54,7 +59,7 @@
     <div id="about" class="container">
       <div class="profile">
         <div class="profile-left">
-          <img src="me2.jpg" class="profile-photo" alt="Responsive image">
+          <img src="pic/optimized/me2.webp" class="profile-photo" alt="Responsive image" width="300" height="400" decoding="async" fetchpriority="high">
           <div class="profile-links">
             <a href="mailto:qiyg@bupt.edu.cn"><i class="fas fa-envelope"></i> Email</a>
             <a href="https://scholar.google.com/citations?user=pQNpf7cAAAAJ&hl=en"><i class="fas fa-graduation-cap"></i> Google Scholar</a>
@@ -66,27 +71,34 @@
           <hr>
           <p>Beijing University of Posts and Telecommunications (BUPT), Beijing, China</p>
 
-          <p>I am an associate professor at BUPT, leading a small research group working on generative and multimodal AI, with recent publications at CVPR, ICLR, ICML, NeurIPS, and IJCV. I received my PhD in Signal Processing from BUPT in 2015, advised by Professor Jun Guo at the Pattern Recognition and Intelligent Systems (PRIS) Laboratory. From 2019 to 2020, I was a visiting scholar at <a href="http://sketchx.ai/">SketchX Lab</a>, headed by <a href="https://scholar.google.co.uk/citations?user=irZFP_AAAAAJ&hl=en">Dr. Yi-Zhe Song</a>, at the Centre for Vision, Speech and Signal Processing (CVSSP), University of Surrey. I was also a guest PhD at Aalborg University, Denmark in 2013, and a visiting researcher at Sun Yat-sen University, China in 2014.</p>
-          <p>My research lies at the intersection of computer vision, generative modeling, and multimodal learning. Recent work focuses on <strong>(i) scalable generative models for video and 3D (autoregressive &amp; diffusion), (ii) geometry- and physics-aware world modeling, (iii) chain-of-thought reasoning for embodied tasks such as vision-language navigation, and (iv) post-training of diffusion models with reinforcement learning</strong>. Earlier work centered on free-hand sketch as a window into human visual abstraction.</p>
-          <p><strong>拟招收2027年博士研究生一名（<a href="https://ai.bupt.edu.cn/info/1050/4311.htm">申请-考核</a>、硕博连读），欢迎带简历邮件联系。</strong></p>
-          <p><strong>常年招收2-4名硕士研究生（保研+考研）、科研实习生若干名（3-6个月及以上），欢迎有</strong><strong style="color: blue">科研热情</strong><strong>的同学带简历邮件联系。</strong></p>
+          <p>I am an associate professor at BUPT, leading a research group on generative and multimodal AI, with recent publications at CVPR, ICLR, ICML, NeurIPS, and IJCV. My research lies at the intersection of computer vision, generative modeling, and multimodal learning, with three main threads:</p>
+          <ul class="research-themes">
+            <li><strong>Visual generation:</strong> scalable autoregressive &amp; diffusion models for image, video and 3D, and RL post-training of diffusion models.</li>
+            <li><strong>World models &amp; embodied reasoning:</strong> geometry- and physics-aware world modeling, chain-of-thought for vision-language navigation.</li>
+            <li><strong>Multimodal agents &amp; abstraction:</strong> LLM/coding agents for visual generation and 3D, and free-hand sketch as a window into human visual abstraction.</li>
+          </ul>
+          <p>I received my PhD from BUPT in 2015 (advisor: Prof. Jun Guo, PRIS Lab), and was a visiting scholar at <a href="http://sketchx.ai/">SketchX Lab</a> (<a href="https://scholar.google.co.uk/citations?user=irZFP_AAAAAJ&hl=en">Dr. Yi-Zhe Song</a>), University of Surrey, in 2019–2020.</p>
+          <div class="profile-recruiting" id="recruiting">
+            <p><strong>Prospective students 招生</strong></p>
+            <p><strong>拟招收2027年博士研究生一名（<a href="https://ai.bupt.edu.cn/info/1050/4896.htm">申请-考核</a>、硕博连读）；常年招收2-4名硕士研究生（保研+考研）、科研实习生若干名（3-6个月及以上）。</strong>欢迎有<strong style="color: blue">科研热情</strong>的同学发送简历至 <a href="mailto:qiyg@bupt.edu.cn?subject=%E7%94%B3%E8%AF%B7-%E5%A7%93%E5%90%8D-%E5%B1%8A%E6%95%B0-%E5%AD%A6%E6%A0%A1">qiyg@bupt.edu.cn</a>，邮件主题请写“申请-姓名-届数-学校”，并附成绩单与代表性项目/论文。</p>
+          </div>
         </div>
       </div>
 
       <hr>
       <div id="news" class="container">
         <h3>News</h3>
-        <ul style="text-align:left;">
+        <ul id="news-list" style="text-align:left;">
           <li><strong>2026-10</strong>: I will serve as an <strong style="color: blue;">Area Chair (AC)</strong> for <strong>ICML 2027</strong>. </li>
           <li><strong>2026-08</strong>: I will serve as an <strong style="color: blue;">Area Chair (AC)</strong> for <strong>ICLR 2027</strong>. </li>
           <li><strong>2026-05</strong>: One paper (Uniform Discrete Diffusion Model + GRPO) is accepted by <strong>ICML 2026</strong> as <strong style="color: rgb(255, 51, 0);">Spotlight</strong>!</li>
           <li><strong>2026-03</strong>: I am invited as an <strong style="color: blue;">Area Chair (AC)</strong> for NeurIPS 2026. </li>
           <li><strong>2026-02</strong>: Two papers (CoT for VLN & LLM for 3D Drawing) including one <strong style="color: rgb(255, 51, 0);">Highlight</strong> to appear in <strong>CVPR 2026</strong>!</li>
           <li><strong>2026-02</strong>: One paper (Complex Sketch Generation) is accepted by <strong>IJCV</strong>!</li>
-          <li><strong>2026-01</strong>: One paper (World Model) to appear in <strong>ICLR 2026</strong>!</li>
-          <li><strong>2026-01</strong>: I am invited as an <strong style="color: blue;">Area Chair (AC)</strong> for <strong>ICPR 2026</strong>! </li>
-          <li><strong>2025-09</strong>: Two papers (Dense Semantic Matching & Diffusion Inversion) to appear in <strong>NeurIPS 2025</strong>! </li>
-          <li><strong>2025-08</strong>: I will serve as an <strong style="color: blue;">Area Chair (AC)</strong> for <strong>ICLR 2026</strong>!</li>
+          <li class="news-item-hidden"><strong>2026-01</strong>: One paper (World Model) to appear in <strong>ICLR 2026</strong>!</li>
+          <li class="news-item-hidden"><strong>2026-01</strong>: I am invited as an <strong style="color: blue;">Area Chair (AC)</strong> for <strong>ICPR 2026</strong>! </li>
+          <li class="news-item-hidden"><strong>2025-09</strong>: Two papers (Dense Semantic Matching & Diffusion Inversion) to appear in <strong>NeurIPS 2025</strong>! </li>
+          <li class="news-item-hidden"><strong>2025-08</strong>: I will serve as an <strong style="color: blue;">Area Chair (AC)</strong> for <strong>ICLR 2026</strong>!</li>
           <li class="news-item-hidden"><strong>2025-07</strong>: One paper (Talking video generation) to appear in <strong>ACM MM 2025</strong>. Check it <a href="https://github.com/Fantasy-AMAP/fantasy-talking">here</a> of our GitHub repo.</li>
           <li class="news-item-hidden"><strong>2025-01</strong>: One paper (Video generation) to appear in <strong>ICLR 2025</strong>.</li>
           <li class="news-item-hidden"><strong>2024-12</strong>: Two papers (Edge detection & Text-to-image generation) to appear in <strong>AAAI 2025</strong> including one <strong style="color:red;">Oral</strong>!</li>
@@ -110,7 +122,7 @@
           <li class="news-item-hidden"><strong>2019-08</strong>: One paper got accepted by IEEE VCIP 2019.</li>
           <li class="news-item-hidden"><strong>2019-05</strong>: Got sponsorship from Chinese Scholarship Council (CSC) for visiting SketchX Lab at CVSSP in University of Surrey for one year!</li>
         </ul>
-        <button id="news-toggle-btn" onclick="toggleNews()">Show more news ▼</button>
+        <button type="button" id="news-toggle-btn" aria-expanded="false" aria-controls="news-list" onclick="toggleNews()">Show more news ▼</button>
       </div>
       <hr>
 
@@ -122,7 +134,8 @@
 
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/udm-grpo.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/udm-grpo.webp" class="img-responsive" alt="Responsive image" width="800" height="221" decoding="async" loading="lazy">
+              <div class="pub-tags"><span class="pub-tag">Visual Generation</span><span class="pub-tag">RL</span></div>
             </div>
             <div class="col-xs-9">
               <div><strong>UDM-GRPO: Stable and Efficient Group Relative Policy Optimization for Uniform Discrete Diffusion Models</strong></div>
@@ -137,7 +150,8 @@
 
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/cvpr26-vln.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/cvpr26-vln.webp" class="img-responsive" alt="Responsive image" width="800" height="371" decoding="async" loading="lazy">
+              <div class="pub-tags"><span class="pub-tag">Embodied Reasoning</span></div>
             </div>
             <div class="col-xs-9">
               <div><strong>FantasyVLN: Unified Multimodal Chain-of-Thought Reasoning for Vision-Language Navigation</strong></div>
@@ -152,7 +166,8 @@
 
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/cvpr26-3draw.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/cvpr26-3draw.webp" class="img-responsive" alt="Responsive image" width="800" height="332" decoding="async" loading="lazy">
+              <div class="pub-tags"><span class="pub-tag">Multimodal Agents</span><span class="pub-tag">3D</span></div>
             </div>
             <div class="col-xs-9">
               <div><strong>3DrawAgent: Teaching LLM to Draw in 3D with Early Contrastive Experience</strong></div>
@@ -167,7 +182,8 @@
 
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/iclr26.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/iclr26.webp" class="img-responsive" alt="Responsive image" width="800" height="475" decoding="async" loading="lazy">
+              <div class="pub-tags"><span class="pub-tag">World Models</span></div>
             </div>
             <div class="col-xs-9">
               <div><strong>FantasyWorld: Geometry-Consistent World Modeling via Unified Video and 3D Prediction</strong></div>
@@ -182,7 +198,8 @@
 
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/preciseinv.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/preciseinv.webp" class="img-responsive" alt="Responsive image" width="800" height="425" decoding="async" loading="lazy">
+              <div class="pub-tags"><span class="pub-tag">Visual Generation</span></div>
             </div>
             <div class="col-xs-9">
               <div><strong>Precise Diffusion Inversion: Towards Novel Samples and Few-Step Models</strong></div>
@@ -197,7 +214,8 @@
 
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/fuse2match.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/fuse2match.webp" class="img-responsive" alt="Responsive image" width="800" height="403" decoding="async" loading="lazy">
+              <div class="pub-tags"><span class="pub-tag">Visual Understanding</span></div>
             </div>
             <div class="col-xs-9">
               <div><strong>Fuse2Match: Training-Free Fusion of Flow, Diffusion, and Contrastive Models for Zero-Shot Semantic Matching</strong></div>
@@ -212,7 +230,8 @@
 
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/iclr25.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/iclr25.webp" class="img-responsive" alt="Responsive image" width="800" height="410" decoding="async" loading="lazy">
+              <div class="pub-tags"><span class="pub-tag">Visual Generation</span></div>
             </div>
             <div class="col-xs-9">
               <div><strong>Autoregressive Video Generation without Vector Quantization</strong></div>
@@ -227,7 +246,8 @@
 
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/aaai25-VG.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/aaai25-VG.webp" class="img-responsive" alt="Responsive image" width="800" height="377" decoding="async" loading="lazy">
+              <div class="pub-tags"><span class="pub-tag">Visual Generation</span></div>
             </div>
             <div class="col-xs-8">
               <div><strong>VersaGen: Unleashing Versatile Visual Control for Text-to-Image Synthesis</strong></div>
@@ -245,7 +265,8 @@
 
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/aaai25-SAUGE.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/aaai25-SAUGE.webp" class="img-responsive" alt="Responsive image" width="800" height="387" decoding="async" loading="lazy">
+              <div class="pub-tags"><span class="pub-tag">Visual Understanding</span></div>
             </div>
             <div class="col-xs-8">
               <div><strong>SAUGE: Taming SAM for Uncertainty-Aligned Multi-Granularity Edge Detection</strong></div>
@@ -260,7 +281,8 @@
 
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/iclr24.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/iclr24.webp" class="img-responsive" alt="Responsive image" width="800" height="293" decoding="async" loading="lazy">
+              <div class="pub-tags"><span class="pub-tag">Sketch</span><span class="pub-tag">Visual Generation</span></div>
             </div>
             <div class="col-xs-8">
               <div><strong>Scale-Adaptive Diffusion Model for Complex Sketch Synthesis</strong></div>
@@ -275,7 +297,8 @@
 
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/cvpr23.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/cvpr23.webp" class="img-responsive" alt="Responsive image" width="800" height="296" decoding="async" loading="lazy">
+              <div class="pub-tags"><span class="pub-tag">Sketch</span><span class="pub-tag">Retrieval</span></div>
             </div>
             <div class="col-xs-8">
               <div><strong>Zero-Shot Everything Sketch-Based Image Retrieval, and in Explainable Style</strong></div>
@@ -290,7 +313,7 @@
 
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/iclr23.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/iclr23.webp" class="img-responsive" alt="Responsive image" width="800" height="312" decoding="async" loading="lazy">
             </div>
             <div class="col-xs-8">
               <div><strong>SketchKnitter: Vectorized Sketch Generation with Diffusion Models</strong></div>
@@ -304,7 +327,7 @@
           <hr style="border: 1px solid #ccc; margin: 30px 0;">
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/accv22.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/accv22.webp" class="img-responsive" alt="Responsive image" width="800" height="487" decoding="async" loading="lazy">
             </div>
             <div class="col-xs-8">
               <div><strong>A Diffusion-ReFinement Model for Sketch-to-Point Modeling</strong></div>
@@ -319,7 +342,7 @@
           <hr style="border: 1px solid #ccc; margin: 30px 0;">
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/bmvc22.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/bmvc22.webp" class="img-responsive" alt="Responsive image" width="800" height="398" decoding="async" loading="lazy">
             </div>
             <div class="col-xs-8">
               <div><strong>DiffSketching: Sketch Control Image Synthesis with Diffusion Models</strong></div>
@@ -333,7 +356,7 @@
           <hr style="border: 1px solid #ccc; margin: 30px 0;">
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/ijcv22.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/ijcv22.webp" class="img-responsive" alt="Responsive image" width="800" height="574" decoding="async" loading="lazy">
             </div>
             <div class="col-xs-8">
               <div><strong>Generative Sketch Healing</strong></div>
@@ -347,7 +370,7 @@
           <hr style="border: 1px solid #ccc; margin: 30px 0;">
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/iccv21.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/iccv21.webp" class="img-responsive" alt="Responsive image" width="800" height="338" decoding="async" loading="lazy">
             </div>
             <div class="col-xs-8">
               <div><strong>SketchLattice: Latticed Representation for Sketch Manipulation</strong></div>
@@ -362,7 +385,7 @@
 
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/pqa-cvpr21.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/pqa-cvpr21.webp" class="img-responsive" alt="Responsive image" width="800" height="315" decoding="async" loading="lazy">
             </div>
             <div class="col-xs-8">
               <div><strong>PQA: Perceptual Question Answering</strong></div>
@@ -377,7 +400,7 @@
 
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/tip21.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/tip21.webp" class="img-responsive" alt="Responsive image" width="800" height="532" decoding="async" loading="lazy">
             </div>
             <div class="col-xs-8">
               <div><strong>Towards Fine-Grained Sketch-Based 3D Shape Retrieval</strong></div>
@@ -391,7 +414,7 @@
           <hr style="border: 1px solid #ccc; margin: 30px 0;">
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/tcsvt20b.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/tcsvt20b.webp" class="img-responsive" alt="Responsive image" width="800" height="523" decoding="async" loading="lazy">
             </div>
             <div class="col-xs-8">
               <div><strong>Towards Practical Sketch-based 3D Shape Generation: The Role of Professional Sketches</strong></div>
@@ -403,7 +426,7 @@
           <hr style="border: 1px solid #ccc; margin: 30px 0;">
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/sh.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/sh.webp" class="img-responsive" alt="Responsive image" width="800" height="371" decoding="async" loading="lazy">
             </div>
             <div class="col-xs-8">
               <div><strong>SketchHealer: A Graph-to-Sequence Network for Recreating Partial Human Sketches</strong></div>
@@ -416,7 +439,7 @@
           <hr style="border: 1px solid #ccc; margin: 30px 0;">
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/s3.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/s3.webp" class="img-responsive" alt="Responsive image" width="800" height="642" decoding="async" loading="lazy">
             </div>
             <div class="col-xs-8">
               <div><strong>S3NET: Graph Representational Network For Sketch Recognition</strong></div>
@@ -428,7 +451,7 @@
           <hr style="border: 1px solid #ccc; margin: 30px 0;">
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/tsd.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/tsd.webp" class="img-responsive" alt="Responsive image" width="800" height="467" decoding="async" loading="lazy">
             </div>
             <div class="col-xs-8">
               <div><strong>Improved Traffic Sign Detection In Videos Through Reasoning Effective RoI Proposals</strong></div>
@@ -440,7 +463,7 @@
           <hr style="border: 1px solid #ccc; margin: 30px 0;">
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/tcsvt20a.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/tcsvt20a.webp" class="img-responsive" alt="Responsive image" width="800" height="336" decoding="async" loading="lazy">
             </div>
             <div class="col-xs-8">
               <div><strong>Sketch Fewer to Recognize More by Learning A Co-regularized Sparse Representation</strong></div>
@@ -453,7 +476,7 @@
           <hr style="border: 1px solid #ccc; margin: 30px 0;">
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/vcip19.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/vcip19.webp" class="img-responsive" alt="Responsive image" width="800" height="427" decoding="async" loading="lazy">
             </div>
             <div class="col-xs-8">
               <div><strong>Unpaired Image-to-Sketch Translation Network for Sketch Synthesis</strong></div>
@@ -465,7 +488,7 @@
           <hr style="border: 1px solid #ccc; margin: 30px 0;">
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/sketchseg+.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/sketchseg+.webp" class="img-responsive" alt="Responsive image" width="800" height="367" decoding="async" loading="lazy">
             </div>
             <div class="col-xs-8">
               <div><strong>SketchSegNet+: An End-to-End Learning of RNN for Multi-Class Sketch Semantic Segmentation</strong></div>
@@ -477,7 +500,7 @@
           <hr style="border: 1px solid #ccc; margin: 30px 0;">
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/vcip17.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/vcip17.webp" class="img-responsive" alt="Responsive image" width="800" height="436" decoding="async" loading="lazy">
             </div>
             <div class="col-xs-8">
               <div><strong>Image Retrieval by Dense Caption Reasoning</strong></div>
@@ -491,7 +514,7 @@
           <hr style="border: 1px solid #ccc; margin: 30px 0;">
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/vase16.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/vase16.webp" class="img-responsive" alt="Responsive image" width="800" height="553" decoding="async" loading="lazy">
             </div>
             <div class="col-xs-8">
               <div><strong>Instance-level Coupled Subspace Learning for Fine-grained Sketch-based Image Retrieval</strong></div>
@@ -503,7 +526,7 @@
           <hr style="border: 1px solid #ccc; margin: 30px 0;">
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/icip16.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/icip16.webp" class="img-responsive" alt="Responsive image" width="800" height="420" decoding="async" loading="lazy">
             </div>
             <div class="col-xs-8">
               <div><strong>Sketch-based Image Retrieval via Siamese Convolutional Neural Network</strong></div>
@@ -515,7 +538,7 @@
           <hr style="border: 1px solid #ccc; margin: 30px 0;">
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/cvpr15.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/cvpr15.webp" class="img-responsive" alt="Responsive image" width="800" height="277" decoding="async" loading="lazy">
             </div>
             <div class="col-xs-8">
               <div><strong>Making Better Use of Edges via Perceptual Grouping</strong></div>
@@ -527,7 +550,7 @@
           <hr style="border: 1px solid #ccc; margin: 30px 0;">
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/neuro15.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/neuro15.webp" class="img-responsive" alt="Responsive image" width="800" height="276" decoding="async" loading="lazy">
             </div>
             <div class="col-xs-8">
               <div><strong>Im2Sketch: Sketch generation by unconflicted perceptual grouping</strong></div>
@@ -542,7 +565,7 @@
           <hr style="border: 1px solid #ccc; margin: 30px 0;">
           <div class="row">
             <div class="col-xs-3">
-              <img src="./pic/icip13.png" class="img-responsive" alt="Responsive image">
+              <img src="pic/optimized/icip13.webp" class="img-responsive" alt="Responsive image" width="800" height="302" decoding="async" loading="lazy">
             </div>
             <div class="col-xs-8">
               <div><strong>sketching by perceptual grouping</strong></div>
@@ -563,31 +586,31 @@
       <h5>PhD Students</h5>
       <div class="members-grid">
         <div class="member-card">
-          <img src="pic/members/zuojing.jpg" class="member-photo" alt="左京">
+          <img src="pic/optimized/members/zuojing.webp" class="member-photo" alt="左京" width="320" height="320" decoding="async" loading="lazy">
           <div class="member-name">Jing Zuo (左京)</div>
           <!-- <div class="member-meta">2024 Fall</div> -->
           <div class="member-meta">Multimodal Reasoning</div>
         </div>
         <div class="member-card">
-          <img src="pic/members/wangyilin.jpg" class="member-photo" alt="王怡琳">
+          <img src="pic/optimized/members/wangyilin.webp" class="member-photo" alt="王怡琳" width="320" height="320" decoding="async" loading="lazy">
           <div class="member-name">Yilin Wang (王怡琳)</div>
           <!-- <div class="member-meta">2026 Fall</div> -->
           <div class="member-meta">Image Generation and Editing</div>
         </div>
         <div class="member-card">
-          <img src="pic/members/pengliyun.jpg" class="member-photo" alt="彭立云">
+          <img src="pic/optimized/members/pengliyun.webp" class="member-photo" alt="彭立云" width="320" height="320" decoding="async" loading="lazy">
           <div class="member-name">Liyun Peng (彭立云)</div>
           <!-- <div class="member-meta">2026 Fall</div> -->
           <div class="member-meta">Multimodal Understanding and Generation</div>
         </div>
         <div class="member-card">
-          <img src="pic/members/guoyanjie.jpg" class="member-photo" alt="郭琰杰">
+          <img src="pic/optimized/members/guoyanjie.webp" class="member-photo" alt="郭琰杰" width="320" height="320" decoding="async" loading="lazy">
           <div class="member-name">Yanjie Guo (郭琰杰)</div>
           <!-- <div class="member-meta">2026 Fall</div> -->
           <div class="member-meta">3D Sketch Vision</div>
         </div>
         <div class="member-card">
-          <img src="pic/members/songteer.jpg" class="member-photo" alt="宋特儿">
+          <img src="pic/optimized/members/songteer.webp" class="member-photo" alt="宋特儿" width="320" height="320" decoding="async" loading="lazy">
           <div class="member-name">Teer Song (宋特儿)</div>
           <!-- <div class="member-meta">2026 Fall</div> -->
           <div class="member-meta">Multimodal Reasoning</div>
@@ -597,66 +620,66 @@
       <h5>Master Students</h5>
       <div class="members-grid">
         <div class="member-card">
-          <img src="pic/members/wangjiaqi.jpg" class="member-photo" alt="王家琪">
+          <img src="pic/optimized/members/wangjiaqi.webp" class="member-photo" alt="王家琪" width="320" height="320" decoding="async" loading="lazy">
           <div class="member-name">Jiaqi Wang (王家琪)</div>
           <!-- <div class="member-meta">2024 Fall</div> -->
           <div class="member-meta">Image Generation</div>
         </div>
         <div class="member-card">
-          <img src="pic/members/tangjunxiao.jpg" class="member-photo" alt="唐浚潇">
+          <img src="pic/optimized/members/tangjunxiao.webp" class="member-photo" alt="唐浚潇" width="320" height="320" decoding="async" loading="lazy">
           <div class="member-name">Junxiao Tang (唐浚潇)</div>
           <!-- <div class="member-meta">2024 Fall</div> -->
           <div class="member-meta">LLM for Motion</div>
         </div>
         <div class="member-card">
-          <img src="pic/members/xiaohongcan.jpg" class="member-photo" alt="肖红灿">
+          <img src="pic/optimized/members/xiaohongcan.webp" class="member-photo" alt="肖红灿" width="320" height="320" decoding="async" loading="lazy">
           <div class="member-name">Hongcan Xiao (肖红灿)</div>
           <!-- <div class="member-meta">2025 Fall</div> -->
           <div class="member-meta">LLM for 3D</div>
         </div>
         <div class="member-card">
-          <img src="pic/members/kezundi.jpg" class="member-photo" alt="柯尊迪">
+          <img src="pic/optimized/members/kezundi.webp" class="member-photo" alt="柯尊迪" width="320" height="320" decoding="async" loading="lazy">
           <div class="member-name">Zundi Ke (柯尊迪)</div>
           <!-- <div class="member-meta">2025 Fall</div> -->
           <div class="member-meta">Visual Abstraction</div>
         </div>
         <div class="member-card">
-          <img src="pic/members/zhangxiaobin.jpg" class="member-photo" alt="张晓斌">
+          <img src="pic/optimized/members/zhangxiaobin.webp" class="member-photo" alt="张晓斌" width="320" height="320" decoding="async" loading="lazy">
           <div class="member-name">Xiaobin Zhang (张晓斌)</div>
           <!-- <div class="member-meta">2025 Fall</div> -->
           <div class="member-meta">3D Vision</div>
         </div>
         <div class="member-card">
-          <img src="pic/members/xiaoxinyue.jpg" class="member-photo" alt="肖欣悦">
+          <img src="pic/optimized/members/xiaoxinyue.webp" class="member-photo" alt="肖欣悦" width="320" height="320" decoding="async" loading="lazy">
           <div class="member-name">Xinyue Xiao (肖欣悦)</div>
           <!-- <div class="member-meta">2026 Fall</div> -->
           <div class="member-meta">Image Generation & Editing</div>
         </div>
         <div class="member-card">
-          <img src="pic/members/zhangxinyue.jpg" class="member-photo" alt="张欣悦">
+          <img src="pic/optimized/members/zhangxinyue.webp" class="member-photo" alt="张欣悦" width="320" height="320" decoding="async" loading="lazy">
           <div class="member-name">Xinyue Zhang (张欣悦)</div>
           <!-- <div class="member-meta">2026 Fall</div> -->
           <div class="member-meta">VLM Post Training</div>
         </div>
         <div class="member-card">
-          <img src="pic/members/liujunwei.jpg" class="member-photo" alt="刘俊玮">
+          <img src="pic/optimized/members/liujunwei.webp" class="member-photo" alt="刘俊玮" width="320" height="320" decoding="async" loading="lazy">
           <div class="member-name">Junwei Liu (刘俊玮)</div>
           <!-- <div class="member-meta">2026 Fall</div> -->
           <div class="member-meta">Image Generation</div>
         </div>
         <div class="member-card">
-          <img src="pic/members/zhangjingxuan.jpg" class="member-photo" alt="张景轩">
+          <img src="pic/optimized/members/zhangjingxuan.webp" class="member-photo" alt="张景轩" width="320" height="320" decoding="async" loading="lazy">
           <div class="member-name">Jingxuan Zhang (张景轩)</div>
           <!-- <div class="member-meta">2026 Fall</div> -->
           <div class="member-meta">Image Generation</div>
         </div>
         <div class="member-card">
-          <img src="pic/members/hezhuoqun.jpg" class="member-photo" alt="何卓群">
+          <img src="pic/optimized/members/hezhuoqun.webp" class="member-photo" alt="何卓群" width="320" height="320" decoding="async" loading="lazy">
           <div class="member-name">Zhuoqun He (何卓群)</div>
           <div class="member-meta">Coding Agent for Visual Generation</div>
         </div>
         <div class="member-card">
-          <img src="pic/members/lvyuman.jpg" class="member-photo" alt="吕雨蔓">
+          <img src="pic/optimized/members/lvyuman.webp" class="member-photo" alt="吕雨蔓" width="320" height="320" decoding="async" loading="lazy">
           <div class="member-name">Yuman Lv (吕雨蔓)</div>
           <div class="member-meta">Coding Agent for Visual Generation</div>
         </div>
@@ -743,11 +766,27 @@
 
     <div class="mastfoot">
             <div class="inner">
-              <p class="text-center">Updated Sep. 2026, page created using <a href="http://getbootstrap.com/">Bootstrap</a></p>
+              <p class="text-center">Updated Nov. 2026, page created using <a href="http://getbootstrap.com/">Bootstrap</a></p>
             </div>
     </div>
 
     <script>
+      function toggleNavigation() {
+        var nav = document.getElementById('navbar');
+        var btn = document.querySelector('.navbar-toggle');
+        var expanded = btn.getAttribute('aria-expanded') !== 'true';
+        nav.classList.toggle('in', expanded);
+        btn.classList.toggle('collapsed', !expanded);
+        btn.setAttribute('aria-expanded', String(expanded));
+      }
+
+      document.querySelectorAll('#navbar a').forEach(function(link) {
+        link.addEventListener('click', function() {
+          var btn = document.querySelector('.navbar-toggle');
+          if (btn.getAttribute('aria-expanded') === 'true') toggleNavigation();
+        });
+      });
+
       function togglePub() {
         var extra = document.getElementById('pub-extra');
         var btn = document.getElementById('pub-toggle-btn');
@@ -777,11 +816,12 @@
       function toggleNews() {
         var items = document.querySelectorAll('li.news-item-hidden');
         var btn = document.getElementById('news-toggle-btn');
-        var isCollapsed = btn.textContent.indexOf('Show all') !== -1;
+        var isCollapsed = btn.getAttribute('aria-expanded') !== 'true';
         items.forEach(function(el) {
           el.style.display = isCollapsed ? 'list-item' : '';
         });
-        btn.textContent = isCollapsed ? 'Show less ▲' : 'Show all news ▼';
+        btn.setAttribute('aria-expanded', String(isCollapsed));
+        btn.textContent = isCollapsed ? 'Show less ▲' : 'Show more news ▼';
       }
     </script>
 
