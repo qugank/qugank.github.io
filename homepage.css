@@ -19,13 +19,6 @@ body {
   scroll-margin-top: 70px;
 }
 
-/* These sections share the outer container's width. */
-#about > .container {
-  width: auto;
-  padding-left: 0;
-  padding-right: 0;
-}
-
 a {
   color: var(--color-link);
 }
@@ -39,6 +32,14 @@ a:hover {
 h1, h2, h3 {
   font-family: var(--font-serif);
   color: var(--color-text);
+}
+
+.accent-blue {
+  color: var(--color-link);
+}
+
+.accent-red {
+  color: var(--color-accent-red);
 }
 
 .starter-template {
@@ -295,27 +296,23 @@ h1, h2, h3 {
   background: #f5f7fb;
 }
 
-#pub .col-xs-3 img,
-#pub .col-xs-4 img {
+#pub .col-xs-3 img {
   border-radius: 6px;
   border: 1px solid var(--color-border);
 }
 
-#pub .col-xs-9 > div:nth-child(2),
-#pub .col-xs-8 > div:nth-child(2) {
+#pub .col-xs-9 > div:nth-child(2) {
   color: var(--color-muted);
   font-size: 13.5px;
 }
 
-#pub .col-xs-9 > div:nth-child(3),
-#pub .col-xs-8 > div:nth-child(3) {
+#pub .col-xs-9 > div:nth-child(3) {
   font-size: 13.5px;
 }
 
-#pub .col-xs-9 > div:last-child a,
-#pub .col-xs-8 > div:last-child a {
+#pub .col-xs-9 > div:last-child a {
   display: inline-block;
-  margin-right: 4px;
+  margin: 2px 6px 2px 0;
   padding: 1px 9px;
   border: 1px solid var(--color-link);
   border-radius: 4px;
@@ -325,8 +322,7 @@ h1, h2, h3 {
   transition: background 0.15s, color 0.15s;
 }
 
-#pub .col-xs-9 > div:last-child a:hover,
-#pub .col-xs-8 > div:last-child a:hover {
+#pub .col-xs-9 > div:last-child a:hover {
   background: var(--color-link);
   color: #fff;
   opacity: 1;
@@ -466,7 +462,6 @@ h1, h2, h3 {
     padding-right: 20px;
   }
 
-  #pub .row > .col-xs-8,
   #pub .row > .col-xs-9 {
     width: 68%;
   }
